@@ -3,8 +3,7 @@ from groq import Groq
 st.set_page_config(page_title ="AI_Interview_Assistant")
 st.title("AI_Interview_Assistant")
 st.caption("Created by Navaneetha Krishnan K")
-role= st.selection("Job Rolo",
-                   ["python","Developeder","Data Analyst","Full Stack Developed"])
+role = st.selectbox("Job Role", ["Software Engineer", "Data Scientist", "Product Manager"])
 key=st.secrets["GROQ_API_KEY"]
 client=Groq(api_key =key)
 prompt="Genrate 5 interview questions for the role of" + role
